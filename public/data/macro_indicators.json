@@ -1,0 +1,21 @@
+{
+  "updated_at": "2026-12-19T01:07:04.721375+09:00",
+  "forex_usd_krw": {
+    "current": 1342.65,
+    "change_20d_pct": 0.59,
+    "change_5d_pct": 1.26,
+    "vs_ma20_pct": 0.91
+  },
+  "oil_wti": {
+    "current": 81.09,
+    "change_20d_pct": -2.55,
+    "change_5d_pct": 5.04,
+    "vs_ma20_pct": -0.86
+  },
+  "kospi": {
+    "current": 5150.48,
+    "change_20d_pct": 5.76,
+    "change_5d_pct": 1.7,
+    "vs_ma20_pct": 0.63
+  }
+}
